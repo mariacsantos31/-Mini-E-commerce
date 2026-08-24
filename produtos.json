@@ -1,0 +1,26 @@
+{ 
+    "name": "Sérum Facial", 
+    "brand": "Sephora", 
+    "price": "R$189,00", 
+    "image": "<img src='img/Maquiagem1.webp' width='150px'>",
+    "description": "Sérum Facial Sephora Collection Efeito Glow Boosting.", 
+ 
+    "name2": "Paleta", 
+    "brand2": "Sephora", 
+    "price2": "R$189,00", 
+    "image2": "<img src='img/Maquiagem2.webp' width='150px'>",
+    "description2": "Sephora Mega Mix Eyeshadow Paleta.", 
+ 
+    "name3": "Hidratante", 
+    "brand3": "Sephora", 
+    "price3": "R$169,00", 
+    "image3": "<img src='img/Maquiagem3.webp' width='150px'>",
+    "description3": "Hidratante em Gel Sephora Collection Brightening Cream.", 
+     
+    "name4": "Máscaras",  
+    "brand4": "Sephora", 
+    "price4": "R$159,00", 
+    "image4": "<img src='img/Maquiagem4.webp' width='150px'>",
+    "description4": "Kit de Máscaras Sephora Collection Coconut Mania."
+     
+}
